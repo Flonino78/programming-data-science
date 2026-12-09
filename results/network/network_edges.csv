@@ -1,0 +1,382 @@
+source,target,source_name,target_name,travel_time_seconds,lines,is_bridge
+IDFM:479928,IDFM:71673,Buzenval,Nation,74.0,9,True
+IDFM:479928,IDFM:71703,Buzenval,Maraîchers,53.0,9,True
+IDFM:474152,IDFM:71315,Porte Dauphine,Victor Hugo,83.0,2,True
+IDFM:474149,IDFM:71359,Château Landon,Gare de l'Est,57.0,7,False
+IDFM:474149,IDFM:71407,Château Landon,Louis Blanc,74.0,7,False
+IDFM:412687,IDFM:71039,Pernety,Plaisance,56.0,13,True
+IDFM:412687,IDFM:73675,Pernety,Gaîté,71.0,13,True
+IDFM:74001,IDFM:71654,Faidherbe - Chaligny,Reuilly - Diderot,60.0,8,False
+IDFM:74001,IDFM:71693,Faidherbe - Chaligny,Ledru-Rollin,62.0,8,False
+IDFM:69974,IDFM:478860,L'Haÿ-les-Roses,Villejuif - Gustave Roussy,129.0,14,True
+IDFM:69974,IDFM:73753,L'Haÿ-les-Roses,Chevilly-Larue (Marché International),129.0,14,True
+IDFM:425779,IDFM:71379,Les Sablons,Neuilly - Porte Maillot,86.0,1,True
+IDFM:425779,IDFM:71442,Les Sablons,Pont de Neuilly,77.0,1,True
+IDFM:479068,IDFM:73636,Étienne Marcel,Réaumur - Sébastopol,52.0,4,False
+IDFM:479068,IDFM:73794,Étienne Marcel,Les Halles,50.0,4,False
+IDFM:71909,IDFM:490779,Mairie des Lilas,Serge Gainsbourg,65.0,11,True
+IDFM:71909,IDFM:71889,Mairie des Lilas,Porte des Lilas,74.0,11,True
+IDFM:71911,IDFM:71885,Pré-Saint-Gervais,Place des Fêtes,111.0,7B,False
+IDFM:71911,IDFM:71930,Pré-Saint-Gervais,Danube,52.0,7B,False
+IDFM:71920,IDFM:71900,Bolivar,Buttes Chaumont,67.0,7B,False
+IDFM:71920,IDFM:71940,Bolivar,Jaurès,45.0,7B,False
+IDFM:71977,IDFM:71961,Riquet,Stalingrad,58.0,7,True
+IDFM:71977,IDFM:72013,Riquet,Crimée,53.0,7,True
+IDFM:71947,IDFM:490779,Romainville - Carnot,Serge Gainsbourg,78.0,11,True
+IDFM:71947,IDFM:71897,Romainville - Carnot,Montreuil - Hôpital,87.0,11,True
+IDFM:71957,IDFM:71940,Laumière,Jaurès,58.0,5,True
+IDFM:71957,IDFM:71972,Laumière,Ourcq,61.0,5,True
+IDFM:71972,IDFM:71989,Ourcq,Porte de Pantin,66.0,5,True
+IDFM:71989,IDFM:72004,Porte de Pantin,Hoche,79.0,5,True
+IDFM:71777,IDFM:71277,Saint-Sébastien - Froissart,Filles du Calvaire,49.0,8,False
+IDFM:71777,IDFM:73622,Saint-Sébastien - Froissart,Chemin Vert,54.0,8,False
+IDFM:71803,IDFM:71311,Oberkampf,République,61.0,"5, 9",False
+IDFM:71803,IDFM:71781,Oberkampf,Saint-Ambroise,69.0,9,False
+IDFM:71803,IDFM:73648,Oberkampf,Richard-Lenoir,70.0,5,False
+IDFM:71801,IDFM:71311,Parmentier,République,76.0,3,False
+IDFM:71801,IDFM:71795,Parmentier,Rue Saint-Maur,55.5,3,False
+IDFM:71817,IDFM:71799,Gallieni,Porte de Bagnolet,71.0,3,True
+IDFM:71815,IDFM:71787,Ménilmontant,Père Lachaise,65.0,2,False
+IDFM:71815,IDFM:71834,Ménilmontant,Couronnes,61.0,2,False
+IDFM:71828,IDFM:71808,Pelleport,Gambetta,53.0,3B,False
+IDFM:71828,IDFM:71860,Pelleport,Saint-Fargeau,57.0,3B,False
+IDFM:71834,IDFM:71853,Couronnes,Belleville,59.0,2,False
+IDFM:71639,IDFM:71673,Picpus,Nation,78.0,6,False
+IDFM:71639,IDFM:73650,Picpus,Bel-Air,65.0,6,False
+IDFM:71808,IDFM:71787,Gambetta,Père Lachaise,90.5,3,False
+IDFM:71808,IDFM:71799,Gambetta,Porte de Bagnolet,79.0,3,True
+IDFM:71864,IDFM:71853,Pyrénées,Belleville,67.0,11,False
+IDFM:71864,IDFM:71868,Pyrénées,Jourdain,44.0,11,False
+IDFM:71868,IDFM:71885,Jourdain,Place des Fêtes,41.0,11,False
+IDFM:71860,IDFM:71889,Saint-Fargeau,Porte des Lilas,63.0,3B,False
+IDFM:71870,IDFM:71885,Télégraphe,Place des Fêtes,57.0,11,False
+IDFM:71870,IDFM:71889,Télégraphe,Porte des Lilas,79.0,11,False
+IDFM:71637,IDFM:463564,Quai de la Rapée,Bastille,93.0,5,False
+IDFM:71637,IDFM:71135,Quai de la Rapée,Gare d'Austerlitz,83.0,5,False
+IDFM:71840,IDFM:71311,Goncourt,République,45.0,11,False
+IDFM:71840,IDFM:71853,Goncourt,Belleville,51.0,11,False
+IDFM:71693,IDFM:463564,Ledru-Rollin,Bastille,58.0,8,False
+IDFM:71853,IDFM:71893,Belleville,Colonel Fabien,69.0,2,False
+IDFM:71694,IDFM:71673,Rue des Boulets,Nation,64.0,9,False
+IDFM:71694,IDFM:73647,Rue des Boulets,Charonne,61.0,9,False
+IDFM:71697,IDFM:71673,Avron,Nation,110.0,2,False
+IDFM:71697,IDFM:71728,Avron,Alexandre Dumas,61.0,2,False
+IDFM:71650,IDFM:71634,Bérault,Château de Vincennes,71.0,1,True
+IDFM:71650,IDFM:71647,Bérault,Saint-Mandé,70.0,1,True
+IDFM:71654,IDFM:71631,Reuilly - Diderot,Montgallet,62.0,8,False
+IDFM:71654,IDFM:71673,Reuilly - Diderot,Nation,78.0,1,False
+IDFM:71654,IDFM:73626,Reuilly - Diderot,Gare de Lyon,74.0,1,False
+IDFM:71647,IDFM:71663,Saint-Mandé,Porte de Vincennes,79.0,1,True
+IDFM:71673,IDFM:71663,Nation,Porte de Vincennes,81.0,1,True
+IDFM:70021,IDFM:69884,Créteil - Préfecture,Pointe du Lac,110.0,8,True
+IDFM:70021,IDFM:70172,Créteil - Préfecture,Créteil - Université,102.0,8,True
+IDFM:71728,IDFM:71751,Alexandre Dumas,Philippe Auguste,53.0,2,False
+IDFM:71725,IDFM:71710,Robespierre,Porte de Montreuil,97.0,9,True
+IDFM:71725,IDFM:71756,Robespierre,Croix de Chavaux,82.0,9,True
+IDFM:482368,IDFM:71337,Havre - Caumartin,Opéra,52.5,3,False
+IDFM:482368,IDFM:71370,Havre - Caumartin,Gare Saint-Lazare,55.5,3,False
+IDFM:482368,IDFM:73689,Havre - Caumartin,Chaussée d'Antin - La Fayette,56.0,9,False
+IDFM:482368,IDFM:73690,Havre - Caumartin,Saint-Augustin,59.0,9,False
+IDFM:71750,IDFM:71781,Voltaire,Saint-Ambroise,66.0,9,False
+IDFM:71750,IDFM:73647,Voltaire,Charonne,57.0,9,False
+IDFM:71756,IDFM:71785,Croix de Chavaux,Mairie de Montreuil,79.0,9,True
+IDFM:71751,IDFM:71787,Philippe Auguste,Père Lachaise,67.0,2,False
+IDFM:71591,IDFM:71579,Porte Dorée,Porte de Charenton,65.0,8,True
+IDFM:71591,IDFM:71595,Porte Dorée,Michel Bizot,69.0,8,True
+IDFM:71710,IDFM:71703,Porte de Montreuil,Maraîchers,64.0,9,True
+IDFM:71595,IDFM:71614,Michel Bizot,Daumesnil,64.0,8,True
+IDFM:71597,IDFM:71607,Quai de la Gare,Bercy,68.0,6,False
+IDFM:71597,IDFM:73651,Quai de la Gare,Chevaleret,48.0,6,False
+IDFM:71572,IDFM:71557,Bibliothèque François Mitterrand,Olympiades,63.0,14,False
+IDFM:71572,IDFM:71576,Bibliothèque François Mitterrand,Cour Saint-Emilion,65.0,14,False
+IDFM:71579,IDFM:71558,Porte de Charenton,Liberté,95.0,8,True
+IDFM:71576,IDFM:71607,Cour Saint-Emilion,Bercy,75.0,14,False
+IDFM:71519,IDFM:72057,Anatole France,Pont de Levallois - Bécon,77.0,3,True
+IDFM:71519,IDFM:73667,Anatole France,Louise Michel,59.0,3,True
+IDFM:70143,IDFM:70248,Villejuif - Louis Aragon,Villejuif Paul Vaillant-Couturier,102.0,7,True
+IDFM:71558,IDFM:70648,Liberté,Charenton - Écoles,75.0,8,True
+IDFM:71557,IDFM:70645,Olympiades,Maison Blanche,91.0,14,False
+IDFM:71556,IDFM:478883,Simplon,Porte de Clignancourt,48.0,4,True
+IDFM:71556,IDFM:71511,Simplon,Marcadet - Poissonniers,46.0,4,True
+IDFM:71545,IDFM:71475,Porte de Clichy,Pont Cardinet,68.0,14,False
+IDFM:71545,IDFM:72118,Porte de Clichy,Mairie de Clichy,100.0,13,True
+IDFM:71545,IDFM:72126,Porte de Clichy,Saint-Ouen,105.0,14,False
+IDFM:71545,IDFM:73661,Porte de Clichy,Brochant,74.0,13,False
+IDFM:71517,IDFM:71485,La Défense,Esplanade de la Défense,75.0,1,True
+IDFM:71528,IDFM:71474,Guy Môquet,La Fourche,89.0,13,False
+IDFM:71528,IDFM:72078,Guy Môquet,Porte de Saint-Ouen,61.0,13,False
+IDFM:71521,IDFM:71492,Jules Joffrin,Lamarck - Caulaincourt,77.0,12,False
+IDFM:71521,IDFM:71511,Jules Joffrin,Marcadet - Poissonniers,58.0,12,False
+IDFM:70172,IDFM:70269,Créteil - Université,Créteil - L'Échat,77.0,8,True
+IDFM:463564,IDFM:71222,Bastille,Saint-Paul (Le Marais),99.0,1,False
+IDFM:463564,IDFM:73621,Bastille,Bréguet-Sabin,54.0,5,False
+IDFM:463564,IDFM:73622,Bastille,Chemin Vert,53.0,8,False
+IDFM:463564,IDFM:73626,Bastille,Gare de Lyon,106.0,1,False
+IDFM:71631,IDFM:71614,Montgallet,Daumesnil,59.0,8,False
+IDFM:71614,IDFM:71606,Daumesnil,Dugommier,56.0,6,False
+IDFM:71614,IDFM:73650,Daumesnil,Bel-Air,57.0,6,False
+IDFM:71606,IDFM:71607,Dugommier,Bercy,61.0,6,False
+IDFM:71607,IDFM:73626,Bercy,Gare de Lyon,57.0,14,False
+IDFM:483315,IDFM:70441,Bagneux - Lucie Aubrac,Barbara,84.0,4,True
+IDFM:478885,IDFM:71351,Le Peletier,Cadet,58.0,7,False
+IDFM:478885,IDFM:73689,Le Peletier,Chaussée d'Antin - La Fayette,58.0,7,False
+IDFM:478860,IDFM:70445,Villejuif - Gustave Roussy,Hôpital Bicêtre,129.0,14,True
+IDFM:71084,IDFM:71054,Porte de Saint-Cloud,Marcel Sembat,106.0,9,True
+IDFM:71084,IDFM:71124,Porte de Saint-Cloud,Exelmans,64.0,9,True
+IDFM:71088,IDFM:71056,Raspail,Denfert-Rochereau,48.0,"4, 6",False
+IDFM:71088,IDFM:71108,Raspail,Edgar Quinet,59.0,6,False
+IDFM:71088,IDFM:71117,Raspail,Vavin,64.0,4,False
+IDFM:71086,IDFM:412992,Lourmel,Boucicaut,54.0,8,True
+IDFM:71086,IDFM:71073,Lourmel,Balard,66.0,8,True
+IDFM:71092,IDFM:71063,Saint-Marcel,Campo-Formio,50.0,5,False
+IDFM:71092,IDFM:71135,Saint-Marcel,Gare d'Austerlitz,80.0,5,False
+IDFM:71091,IDFM:71075,Vaugirard,Convention,55.0,12,True
+IDFM:71091,IDFM:71113,Vaugirard,Volontaires,60.0,12,True
+IDFM:70721,IDFM:71147,Boulogne Pont de Saint-Cloud,Boulogne Jean Jaurès,99.0,10,True
+IDFM:72168,IDFM:490784,Mairie de Saint-Ouen,Saint-Denis - Pleyel,83.0,14,True
+IDFM:72168,IDFM:72126,Mairie de Saint-Ouen,Saint-Ouen,94.0,14,False
+IDFM:72168,IDFM:72128,Mairie de Saint-Ouen,Garibaldi,80.0,13,False
+IDFM:72168,IDFM:72217,Mairie de Saint-Ouen,Carrefour Pleyel,97.0,13,True
+IDFM:72128,IDFM:72078,Garibaldi,Porte de Saint-Ouen,97.0,13,False
+IDFM:72118,IDFM:72203,Mairie de Clichy,Gabriel Péri,147.0,13,True
+IDFM:70698,IDFM:71034,Pont de Sèvres,Billancourt,69.0,9,True
+IDFM:70671,IDFM:70990,Mairie d'Issy,Corentin Celton,80.0,12,True
+IDFM:71033,IDFM:71001,Place d'Italie,Tolbiac,62.0,7,False
+IDFM:71033,IDFM:71013,Place d'Italie,Corvisart,68.0,6,False
+IDFM:71033,IDFM:71043,Place d'Italie,Nationale,57.0,6,False
+IDFM:71033,IDFM:71063,Place d'Italie,Campo-Formio,113.0,5,False
+IDFM:71033,IDFM:71076,Place d'Italie,Les Gobelins,64.0,7,False
+IDFM:71030,IDFM:70657,Alésia,Porte d'Orléans,74.0,4,True
+IDFM:71030,IDFM:73653,Alésia,Mouton-Duvernet,45.0,4,True
+IDFM:71034,IDFM:71054,Billancourt,Marcel Sembat,68.0,9,True
+IDFM:71039,IDFM:71006,Plaisance,Porte de Vanves,69.0,13,True
+IDFM:71026,IDFM:71013,Glacière,Corvisart,72.0,6,False
+IDFM:71026,IDFM:71041,Glacière,Saint-Jacques,53.0,6,False
+IDFM:71006,IDFM:73766,Porte de Vanves,Malakoff - Plateau de Vanves,83.0,13,True
+IDFM:71001,IDFM:70645,Tolbiac,Maison Blanche,60.0,7,False
+IDFM:71076,IDFM:71100,Les Gobelins,Censier - Daubenton,69.0,7,False
+IDFM:71075,IDFM:71045,Convention,Porte de Versailles,88.0,12,True
+IDFM:71056,IDFM:71041,Denfert-Rochereau,Saint-Jacques,48.0,6,False
+IDFM:71056,IDFM:73653,Denfert-Rochereau,Mouton-Duvernet,36.0,4,True
+IDFM:71043,IDFM:73651,Nationale,Chevaleret,47.0,6,False
+IDFM:71045,IDFM:70990,Porte de Versailles,Corentin Celton,85.0,12,True
+IDFM:415852,IDFM:71222,Hôtel de Ville,Saint-Paul (Le Marais),62.0,1,False
+IDFM:415852,IDFM:71264,Hôtel de Ville,Châtelet,44.0,"1, 11",False
+IDFM:415852,IDFM:71273,Hôtel de Ville,Rambuteau,46.0,11,False
+IDFM:72064,IDFM:71510,Porte de la Chapelle,Marx Dormoy,84.0,12,True
+IDFM:72064,IDFM:74041,Porte de la Chapelle,Front Populaire,129.0,12,True
+IDFM:72024,IDFM:72004,Église de Pantin,Hoche,76.0,5,True
+IDFM:72024,IDFM:72039,Église de Pantin,Bobigny - Pantin - Raymond Queneau,99.0,5,True
+IDFM:72013,IDFM:72031,Crimée,Corentin Cariou,61.0,7,True
+IDFM:72039,IDFM:72486,Bobigny - Pantin - Raymond Queneau,Bobigny - Pablo Picasso,200.0,5,True
+IDFM:72031,IDFM:72430,Corentin Cariou,Porte de la Villette,72.0,7,True
+IDFM:72358,IDFM:72326,Saint-Denis - Université,Basilique de Saint-Denis,110.0,13,True
+IDFM:72326,IDFM:72285,Basilique de Saint-Denis,Saint-Denis - Porte de Paris,75.0,13,True
+IDFM:73788,IDFM:71264,Pyramides,Châtelet,79.0,14,False
+IDFM:73788,IDFM:71297,Pyramides,Palais Royal - Musée du Louvre,56.0,7,False
+IDFM:73788,IDFM:71324,Pyramides,Madeleine,63.0,14,False
+IDFM:73788,IDFM:71337,Pyramides,Opéra,63.0,7,False
+IDFM:73794,IDFM:71264,Les Halles,Châtelet,48.0,4,False
+IDFM:73753,IDFM:69677,Chevilly-Larue (Marché International),Thiais - Orly (Pont de Rungis),95.0,14,True
+IDFM:73766,IDFM:70562,Malakoff - Plateau de Vanves,Malakoff - Rue Étienne Dolet,98.0,13,True
+IDFM:72217,IDFM:72285,Carrefour Pleyel,Saint-Denis - Porte de Paris,125.0,13,True
+IDFM:72240,IDFM:72203,Les Agnettes,Gabriel Péri,93.0,13,True
+IDFM:72240,IDFM:72286,Les Agnettes,Asnières - Gennevilliers - Les Courtilles,73.0,13,True
+IDFM:73618,IDFM:71216,Odéon,Saint-Germain-des-Prés,45.0,4,False
+IDFM:73618,IDFM:73619,Odéon,Cluny - La Sorbonne,41.0,10,False
+IDFM:73618,IDFM:73620,Odéon,Saint-Michel Notre-Dame,57.0,4,False
+IDFM:73618,IDFM:73639,Odéon,Mabillon,60.0,10,False
+IDFM:73619,IDFM:71190,Cluny - La Sorbonne,Maubert - Mutualité,42.0,10,False
+IDFM:71510,IDFM:71511,Marx Dormoy,Marcadet - Poissonniers,82.0,12,True
+IDFM:73656,IDFM:71301,Kléber,Boissière,50.0,6,False
+IDFM:73656,IDFM:71347,Kléber,Charles de Gaulle - Étoile,97.0,6,False
+IDFM:73658,IDFM:71124,Michel-Ange - Molitor,Exelmans,43.0,9,True
+IDFM:73658,IDFM:71141,Michel-Ange - Molitor,Chardon Lagache,60.0,10,False
+IDFM:73658,IDFM:71147,Michel-Ange - Molitor,Boulogne Jean Jaurès,116.0,10,False
+IDFM:73658,IDFM:71169,Michel-Ange - Molitor,Porte d'Auteuil,100.0,10,False
+IDFM:73658,IDFM:71206,Michel-Ange - Molitor,Michel-Ange - Auteuil,50.0,9,False
+IDFM:73657,IDFM:71206,Jasmin,Michel-Ange - Auteuil,78.0,9,False
+IDFM:73657,IDFM:71243,Jasmin,Ranelagh,54.0,9,False
+IDFM:71511,IDFM:71469,Marcadet - Poissonniers,Château Rouge,41.0,4,False
+IDFM:73648,IDFM:73621,Richard-Lenoir,Bréguet-Sabin,60.0,5,False
+IDFM:73639,IDFM:71203,Mabillon,Sèvres - Babylone,72.0,10,False
+IDFM:73642,IDFM:71270,Assemblée Nationale,Solférino,45.0,12,False
+IDFM:73642,IDFM:71298,Assemblée Nationale,Concorde,74.0,12,False
+IDFM:73640,IDFM:71138,Rennes,Notre-Dame-des-Champs,56.0,12,False
+IDFM:73640,IDFM:71203,Rennes,Sèvres - Babylone,49.0,12,False
+IDFM:73635,IDFM:71313,Bourse,Quatre Septembre,54.5,3,False
+IDFM:73635,IDFM:73634,Bourse,Sentier,53.0,3,False
+IDFM:73641,IDFM:71125,Falguière,Pasteur,61.0,12,False
+IDFM:73641,IDFM:71139,Falguière,Gare Montparnasse,56.0,12,False
+IDFM:73630,IDFM:71264,Louvre - Rivoli,Châtelet,52.0,1,False
+IDFM:73630,IDFM:71297,Louvre - Rivoli,Palais Royal - Musée du Louvre,45.0,1,False
+IDFM:73636,IDFM:71293,Réaumur - Sébastopol,Arts et Métiers,51.0,3,False
+IDFM:73636,IDFM:73633,Réaumur - Sébastopol,Strasbourg - Saint-Denis,43.0,4,False
+IDFM:73636,IDFM:73634,Réaumur - Sébastopol,Sentier,55.0,3,False
+IDFM:73633,IDFM:71311,Strasbourg - Saint-Denis,République,91.0,"8, 9",False
+IDFM:73633,IDFM:71320,Strasbourg - Saint-Denis,Bonne Nouvelle,47.0,"8, 9",False
+IDFM:73633,IDFM:71333,Strasbourg - Saint-Denis,Château d'Eau,43.0,4,False
+IDFM:73626,IDFM:71264,Gare de Lyon,Châtelet,166.0,14,False
+IDFM:73617,IDFM:71370,Europe,Gare Saint-Lazare,61.5,3,False
+IDFM:73617,IDFM:71403,Europe,Villiers,76.0,3,False
+IDFM:73620,IDFM:71223,Saint-Michel Notre-Dame,Cité,45.0,4,False
+IDFM:73690,IDFM:71346,Saint-Augustin,Miromesnil,71.0,9,False
+IDFM:73695,IDFM:72460,Fort d'Aubervilliers,Aubervilliers - Pantin - Quatre Chemins,114.0,7,True
+IDFM:73695,IDFM:73696,Fort d'Aubervilliers,La Courneuve - 8 Mai 1945,103.0,7,True
+IDFM:73689,IDFM:71330,Chaussée d'Antin - La Fayette,Richelieu - Drouot,52.0,9,False
+IDFM:73689,IDFM:71337,Chaussée d'Antin - La Fayette,Opéra,72.0,7,False
+IDFM:73671,IDFM:71376,Monceau,Courcelles,49.0,2,False
+IDFM:73671,IDFM:71403,Monceau,Villiers,62.0,2,False
+IDFM:73675,IDFM:71139,Gaîté,Gare Montparnasse,75.0,13,True
+IDFM:73661,IDFM:71474,Brochant,La Fourche,75.0,13,False
+IDFM:73667,IDFM:71450,Louise Michel,Porte de Champerret,68.0,3,True
+IDFM:71485,IDFM:71442,Esplanade de la Défense,Pont de Neuilly,75.0,1,True
+IDFM:71492,IDFM:71432,Lamarck - Caulaincourt,Abbesses,63.0,12,False
+IDFM:71419,IDFM:71409,Anvers,Pigalle,66.0,2,False
+IDFM:71419,IDFM:71426,Anvers,Barbès - Rochechouart,63.0,2,False
+IDFM:72524,IDFM:72491,Mairie d'Aubervilliers,Aimé Césaire,76.0,12,True
+IDFM:71423,IDFM:71416,Wagram,Malesherbes,54.5,3,True
+IDFM:71423,IDFM:71453,Wagram,Péreire Levallois,48.0,3,True
+IDFM:71420,IDFM:71409,Blanche,Pigalle,55.0,2,False
+IDFM:71420,IDFM:71435,Blanche,Place de Clichy,57.0,2,False
+IDFM:71426,IDFM:71410,Barbès - Rochechouart,Gare du Nord,75.0,4,False
+IDFM:71426,IDFM:71434,Barbès - Rochechouart,La Chapelle,78.0,2,False
+IDFM:71426,IDFM:71469,Barbès - Rochechouart,Château Rouge,41.0,4,False
+IDFM:70426,IDFM:70358,Maisons-Alfort - Stade,Maisons-Alfort - Les Juilliottes,90.0,8,True
+IDFM:70426,IDFM:70522,Maisons-Alfort - Stade,École Vétérinaire de Maisons-Alfort,84.0,8,True
+IDFM:70269,IDFM:70358,Créteil - L'Échat,Maisons-Alfort - Les Juilliottes,83.0,8,True
+IDFM:71435,IDFM:71382,Place de Clichy,Liège,69.0,13,False
+IDFM:71435,IDFM:71408,Place de Clichy,Rome,65.0,2,False
+IDFM:71435,IDFM:71474,Place de Clichy,La Fourche,45.0,13,False
+IDFM:71432,IDFM:71409,Abbesses,Pigalle,45.0,12,False
+IDFM:71434,IDFM:71961,La Chapelle,Stalingrad,55.0,2,False
+IDFM:71403,IDFM:71408,Villiers,Rome,66.0,2,False
+IDFM:71403,IDFM:71416,Villiers,Malesherbes,72.5,3,True
+IDFM:70248,IDFM:70375,Villejuif Paul Vaillant-Couturier,Villejuif Léo Lagrange,92.0,7,True
+IDFM:71410,IDFM:71359,Gare du Nord,Gare de l'Est,67.0,"4, 5",False
+IDFM:71410,IDFM:71961,Gare du Nord,Stalingrad,115.0,5,False
+IDFM:71407,IDFM:71940,Louis Blanc,Jaurès,68.0,7B,False
+IDFM:71407,IDFM:71961,Louis Blanc,Stalingrad,67.0,7,False
+IDFM:71409,IDFM:71366,Pigalle,Saint-Georges,67.0,12,False
+IDFM:71475,IDFM:71370,Pont Cardinet,Gare Saint-Lazare,128.0,14,False
+IDFM:71453,IDFM:71450,Péreire Levallois,Porte de Champerret,66.5,3,True
+IDFM:71370,IDFM:71324,Gare Saint-Lazare,Madeleine,64.0,"12, 14",False
+IDFM:71370,IDFM:71346,Gare Saint-Lazare,Miromesnil,104.0,13,False
+IDFM:71370,IDFM:71355,Gare Saint-Lazare,Trinité - d'Estienne d'Orves,53.0,12,False
+IDFM:71370,IDFM:71382,Gare Saint-Lazare,Liège,65.0,13,False
+IDFM:71366,IDFM:71350,Saint-Georges,Notre-Dame-de-Lorette,72.0,12,False
+IDFM:71367,IDFM:71347,Ternes,Charles de Gaulle - Étoile,56.0,2,False
+IDFM:71367,IDFM:71376,Ternes,Courcelles,55.0,2,False
+IDFM:71363,IDFM:71351,Poissonnière,Cadet,47.0,7,False
+IDFM:71363,IDFM:71359,Poissonnière,Gare de l'Est,92.0,7,False
+IDFM:71379,IDFM:71348,Neuilly - Porte Maillot,Argentine,69.0,1,True
+IDFM:72430,IDFM:72460,Porte de la Villette,Aubervilliers - Pantin - Quatre Chemins,96.0,7,True
+IDFM:72491,IDFM:74041,Aimé Césaire,Front Populaire,97.0,12,True
+IDFM:71301,IDFM:71285,Boissière,Trocadéro,47.0,6,False
+IDFM:71305,IDFM:71274,Champs-Élysées - Clemenceau,Invalides,83.0,13,False
+IDFM:71305,IDFM:71298,Champs-Élysées - Clemenceau,Concorde,74.0,1,False
+IDFM:71305,IDFM:71318,Champs-Élysées - Clemenceau,Franklin D. Roosevelt,59.0,1,False
+IDFM:71305,IDFM:71346,Champs-Élysées - Clemenceau,Miromesnil,75.0,13,False
+IDFM:70375,IDFM:70452,Villejuif Léo Lagrange,Le Kremlin-Bicêtre,69.0,7,True
+IDFM:71311,IDFM:71277,République,Filles du Calvaire,65.0,8,False
+IDFM:71311,IDFM:71293,République,Arts et Métiers,77.0,11,False
+IDFM:71311,IDFM:71296,République,Temple,48.0,3,False
+IDFM:71311,IDFM:71322,République,Jacques Bonsergent,65.0,5,False
+IDFM:71313,IDFM:71337,Quatre Septembre,Opéra,60.0,3,False
+IDFM:71315,IDFM:71347,Victor Hugo,Charles de Gaulle - Étoile,87.0,2,True
+IDFM:71328,IDFM:71318,George V,Franklin D. Roosevelt,59.0,1,False
+IDFM:71328,IDFM:71347,George V,Charles de Gaulle - Étoile,62.0,1,False
+IDFM:71320,IDFM:71326,Bonne Nouvelle,Grands Boulevards,48.0,"8, 9",False
+IDFM:71318,IDFM:71290,Franklin D. Roosevelt,Alma - Marceau,80.0,9,False
+IDFM:71318,IDFM:71334,Franklin D. Roosevelt,Saint-Philippe-du-Roule,57.0,9,False
+IDFM:71326,IDFM:71330,Grands Boulevards,Richelieu - Drouot,54.0,"8, 9",False
+IDFM:71324,IDFM:71298,Madeleine,Concorde,63.0,"12, 8",False
+IDFM:71324,IDFM:71337,Madeleine,Opéra,50.0,8,False
+IDFM:71322,IDFM:71359,Jacques Bonsergent,Gare de l'Est,81.0,5,False
+IDFM:71330,IDFM:71337,Richelieu - Drouot,Opéra,63.0,8,False
+IDFM:71333,IDFM:71359,Château d'Eau,Gare de l'Est,47.0,4,False
+IDFM:71334,IDFM:71346,Saint-Philippe-du-Roule,Miromesnil,58.0,9,False
+IDFM:71347,IDFM:71348,Charles de Gaulle - Étoile,Argentine,58.0,1,True
+IDFM:71350,IDFM:71355,Notre-Dame-de-Lorette,Trinité - d'Estienne d'Orves,49.0,12,False
+IDFM:70537,IDFM:70488,Pierre et Marie Curie,Mairie d'Ivry,107.0,7,True
+IDFM:70537,IDFM:70636,Pierre et Marie Curie,Porte d'Ivry,76.0,7,True
+IDFM:70522,IDFM:70648,École Vétérinaire de Maisons-Alfort,Charenton - Écoles,97.0,8,True
+IDFM:71133,IDFM:71100,Place Monge,Censier - Daubenton,48.0,7,False
+IDFM:71133,IDFM:71148,Place Monge,Jussieu,61.0,7,False
+IDFM:71285,IDFM:71237,Trocadéro,Passy,72.0,6,False
+IDFM:71285,IDFM:71292,Trocadéro,Rue de la Pompe,63.0,9,False
+IDFM:71285,IDFM:71294,Trocadéro,Iéna,67.0,9,False
+IDFM:71284,IDFM:71297,Tuileries,Palais Royal - Musée du Louvre,55.0,1,False
+IDFM:71284,IDFM:71298,Tuileries,Concorde,49.0,1,False
+IDFM:71297,IDFM:71253,Palais Royal - Musée du Louvre,Pont Neuf,87.0,7,False
+IDFM:71290,IDFM:71294,Alma - Marceau,Iéna,64.0,9,False
+IDFM:71296,IDFM:71293,Temple,Arts et Métiers,50.0,3,False
+IDFM:71298,IDFM:71274,Concorde,Invalides,87.0,8,False
+IDFM:71293,IDFM:71273,Arts et Métiers,Rambuteau,58.0,11,False
+IDFM:71292,IDFM:474150,Rue de la Pompe,La Muette,100.0,9,False
+IDFM:71270,IDFM:71227,Solférino,Rue du Bac,50.0,12,False
+IDFM:71264,IDFM:71217,Châtelet,Pont Marie (Cité des Arts),75.0,7,False
+IDFM:71264,IDFM:71223,Châtelet,Cité,60.0,4,False
+IDFM:71264,IDFM:71253,Châtelet,Pont Neuf,69.0,7,False
+IDFM:71274,IDFM:71232,Invalides,Varenne,59.0,13,False
+IDFM:71274,IDFM:71242,Invalides,La Tour-Maubourg,68.0,8,False
+IDFM:71243,IDFM:474150,Ranelagh,La Muette,56.0,9,False
+IDFM:71242,IDFM:71224,La Tour-Maubourg,École Militaire,54.0,8,False
+IDFM:71224,IDFM:71199,École Militaire,La Motte-Picquet - Grenelle,85.0,8,False
+IDFM:71227,IDFM:71203,Rue du Bac,Sèvres - Babylone,52.0,12,False
+IDFM:70452,IDFM:70645,Le Kremlin-Bicêtre,Maison Blanche,109.0,7,True
+IDFM:71237,IDFM:473829,Passy,Bir-Hakeim,49.0,6,False
+IDFM:71201,IDFM:71148,Sully - Morland,Jussieu,90.0,7,False
+IDFM:71201,IDFM:71217,Sully - Morland,Pont Marie (Cité des Arts),61.0,7,False
+IDFM:63284,IDFM:69677,Aéroport d’Orly (Terminaux 1-2-3),Thiais - Orly (Pont de Rungis),139.0,14,True
+IDFM:71232,IDFM:71204,Varenne,Saint-François-Xavier,56.0,13,False
+IDFM:71204,IDFM:71159,Saint-François-Xavier,Duroc,54.0,13,False
+IDFM:71206,IDFM:71166,Michel-Ange - Auteuil,Église d'Auteuil,59.0,10,False
+IDFM:71206,IDFM:71169,Michel-Ange - Auteuil,Porte d'Auteuil,72.0,10,False
+IDFM:71203,IDFM:71170,Sèvres - Babylone,Vaneau,53.0,10,False
+IDFM:71202,IDFM:71184,Saint-Sulpice,Saint-Placide,49.0,4,False
+IDFM:71202,IDFM:71216,Saint-Sulpice,Saint-Germain-des-Prés,57.0,4,False
+IDFM:70445,IDFM:70645,Hôpital Bicêtre,Maison Blanche,108.0,14,True
+IDFM:70441,IDFM:70586,Barbara,Mairie de Montrouge,97.0,4,True
+IDFM:473829,IDFM:71197,Bir-Hakeim,Dupleix,54.0,6,False
+IDFM:70604,IDFM:70596,Porte de Choisy,Porte d'Italie,54.0,7,True
+IDFM:70604,IDFM:70636,Porte de Choisy,Porte d'Ivry,58.0,7,True
+IDFM:70645,IDFM:70596,Maison Blanche,Porte d'Italie,59.0,7,True
+IDFM:70657,IDFM:70586,Porte d'Orléans,Mairie de Montrouge,80.0,4,True
+IDFM:71166,IDFM:71150,Église d'Auteuil,Javel,91.0,10,False
+IDFM:71162,IDFM:71141,Mirabeau,Chardon Lagache,53.0,10,False
+IDFM:71162,IDFM:71150,Mirabeau,Javel,68.0,10,False
+IDFM:71167,IDFM:71144,Cambronne,Sèvres-Lecourbe,52.0,6,False
+IDFM:71167,IDFM:71199,Cambronne,La Motte-Picquet - Grenelle,38.0,6,False
+IDFM:71169,IDFM:71147,Porte d'Auteuil,Boulogne Jean Jaurès,137.0,10,False
+IDFM:71170,IDFM:71159,Vaneau,Duroc,61.0,10,False
+IDFM:71184,IDFM:71139,Saint-Placide,Gare Montparnasse,65.0,4,False
+IDFM:71199,IDFM:71132,La Motte-Picquet - Grenelle,Commerce,79.0,8,True
+IDFM:71199,IDFM:71157,La Motte-Picquet - Grenelle,Ségur,93.0,10,False
+IDFM:71199,IDFM:71158,La Motte-Picquet - Grenelle,Avenue Émile Zola,62.0,10,False
+IDFM:71199,IDFM:71197,La Motte-Picquet - Grenelle,Dupleix,45.0,6,False
+IDFM:71190,IDFM:71153,Maubert - Mutualité,Cardinal Lemoine,57.0,10,False
+IDFM:71125,IDFM:71113,Pasteur,Volontaires,49.0,12,True
+IDFM:71125,IDFM:71139,Pasteur,Gare Montparnasse,70.0,6,False
+IDFM:71125,IDFM:71144,Pasteur,Sèvres-Lecourbe,59.0,6,False
+IDFM:71135,IDFM:71148,Gare d'Austerlitz,Jussieu,108.0,10,False
+IDFM:71138,IDFM:71139,Notre-Dame-des-Champs,Gare Montparnasse,66.0,12,False
+IDFM:71139,IDFM:71108,Gare Montparnasse,Edgar Quinet,54.0,6,False
+IDFM:71139,IDFM:71117,Gare Montparnasse,Vavin,37.0,4,False
+IDFM:71139,IDFM:71159,Gare Montparnasse,Duroc,71.0,13,False
+IDFM:71137,IDFM:412992,Félix Faure,Boucicaut,50.0,8,True
+IDFM:71137,IDFM:71132,Félix Faure,Commerce,47.0,8,True
+IDFM:71148,IDFM:71153,Jussieu,Cardinal Lemoine,56.0,10,False
+IDFM:71159,IDFM:71157,Duroc,Ségur,79.0,10,False
+IDFM:71158,IDFM:71156,Avenue Émile Zola,Charles Michels,62.0,10,False
+IDFM:71156,IDFM:71150,Charles Michels,Javel,65.0,10,False
+IDFM:70562,IDFM:461505,Malakoff - Rue Étienne Dolet,Châtillon - Montrouge,68.0,13,True
+IDFM:426280,IDFM:490783,Rosny Bois Perrier,Coteaux Beauclair,97.0,11,True
+IDFM:71787,IDFM:71795,Père Lachaise,Rue Saint-Maur,65.5,3,False
+IDFM:71961,IDFM:71940,Stalingrad,Jaurès,50.0,"2, 5",False
+IDFM:71940,IDFM:71893,Jaurès,Colonel Fabien,63.0,2,False
+IDFM:71930,IDFM:71906,Danube,Botzaris,67.0,7B,False
+IDFM:71906,IDFM:71885,Botzaris,Place des Fêtes,69.0,7B,False
+IDFM:71906,IDFM:71900,Botzaris,Buttes Chaumont,57.0,7B,False
+IDFM:71897,IDFM:490782,Montreuil - Hôpital,La Dhuys,80.0,11,True
+IDFM:490783,IDFM:490782,Coteaux Beauclair,La Dhuys,56.0,11,True
