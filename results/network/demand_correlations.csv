@@ -1,0 +1,5 @@
+,mean_daily_validations
+degree_centrality,0.33255455884413776
+betweenness_centrality,0.29413618303200784
+eigenvector_centrality,0.14116069845542573
+closeness_centrality,0.12279101750264808
