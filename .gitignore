@@ -1,0 +1,19 @@
+# Datasets
+data/raw/**
+data/processed/**
+
+# Preserve directory structure
+!data/**/
+!data/**/.gitkeep
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+
+# macOS
+.DS_Store
+data/.datasets-v1-installed
+
+data/.datasets-v2-installed
